@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menuHome"
+        android:icon="@drawable/baseline_account_balance_24"
+        android:orderInCategory="100"
+        android:title="Home"
+        app:showAsAction="ifRoom"
+
+        />
+    <item
+        android:id="@+id/menuDash"
+        android:orderInCategory="200"
+        android:title="Dash"
+        android:icon="@drawable/baseline_accessible_forward_24"
+        app:showAsAction="ifRoom"
+        
+        />
+
+    <item
+        android:id="@+id/menuLogin"
+        android:orderInCategory="200"
+        android:title="Log in "
+        android:icon="@drawable/baseline_flutter_dash_24"
+        app:showAsAction="ifRoom"
+
+        />
+</menu>
